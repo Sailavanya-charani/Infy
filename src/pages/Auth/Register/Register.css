@@ -1,0 +1,114 @@
+/* Container */
+.register-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f9f9fa);
+  font-family: 'Urbanist', sans-serif;
+}
+
+/* Card */
+.register-card {
+  display: flex;
+  width: 750px;
+  height: 400px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Left Panel */
+.register-left {
+  width: 40%;
+  background: #1D5BA0;
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.register-left h2 {
+  font-size: 30px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* Right Panel */
+.register-right {
+  width: 60%;
+  padding: 40px;
+}
+
+.register-right h3 {
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.register-input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.register-input-group input {
+  border: none;
+  outline: none;
+  flex: 1;
+  margin-left: 10px;
+}
+
+.register-icon {
+  color: #2f6df6;
+  font-size: 20px;
+}
+
+/* Toggle */
+.register-input-group span {
+  cursor: pointer;
+  color: #2f6df6;
+}
+
+/* Button */
+.register-btn {
+  width: 100%;
+  padding: 12px;
+  background: #1D5BA0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.register-btn:hover {
+  background: #163f73;
+}
+
+/* Error */
+.register-error {
+  color: red;
+  font-size: var(--fs-small);
+  margin-bottom: 10px;
+}
+
+/* Footer */
+.register-text {
+  margin-top: 15px;
+  font-size: var(--fs-text);
+}
+
+.register-text span {
+  color: var(--text-main);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.register-text span:hover {
+  text-decoration: underline;
+}

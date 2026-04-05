@@ -1,0 +1,403 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); */
+
+.admin-auth-page *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Urbanist', sans-serif;
+color:#fff;
+}
+
+.admin-auth-page{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+width:100%;
+background:#1a1a2e;
+padding:20px;
+}
+.admin-auth-footer{
+margin-top:30px;
+text-align:center;
+padding:15px;
+font-size:14px;
+color:#fff;
+}
+
+.admin-auth-footer a{
+color:#00d4ff;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.admin-auth-footer a:hover{
+text-decoration:underline;
+color:#00b8d4;
+}
+
+.admin-auth-wrapper{
+position:relative;
+width:100%;
+max-width:800px;
+height:500px;
+border:2px solid #00d4ff;
+box-shadow:0 0 25px #00d4ff;
+overflow:hidden;
+}
+
+.admin-auth-wrapper .admin-auth-credentials-panel{
+position:absolute;
+top:0;
+width:50%;
+height:100%;
+display:flex;
+justify-content:center;
+flex-direction:column;
+}
+
+.admin-auth-credentials-panel.signin{
+left:0;
+padding:0 40px;
+}
+
+.admin-auth-credentials-panel.signin .slide-element{
+transform:translateX(0%);
+transition:.7s;
+opacity:1;
+}
+
+.admin-auth-credentials-panel.signin .slide-element:nth-child(1){transition-delay:2.1s;}
+.admin-auth-credentials-panel.signin .slide-element:nth-child(2){transition-delay:2.2s;}
+.admin-auth-credentials-panel.signin .slide-element:nth-child(3){transition-delay:2.3s;}
+.admin-auth-credentials-panel.signin .slide-element:nth-child(4){transition-delay:2.4s;}
+.admin-auth-credentials-panel.signin .slide-element:nth-child(5){transition-delay:2.5s;}
+
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signin .slide-element{
+transform:translateX(-120%);
+opacity:0;
+}
+
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signin .slide-element:nth-child(1){transition-delay:0s;}
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signin .slide-element:nth-child(2){transition-delay:.1s;}
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signin .slide-element:nth-child(3){transition-delay:.2s;}
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signin .slide-element:nth-child(4){transition-delay:.3s;}
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signin .slide-element:nth-child(5){transition-delay:.4s;}
+
+.admin-auth-credentials-panel.signup{
+right:0;
+padding:0 60px;
+}
+
+.admin-auth-credentials-panel.signup .slide-element{
+transform:translateX(120%);
+transition:.7s ease;
+opacity:0;
+filter:blur(10px);
+}
+
+.admin-auth-credentials-panel.signup .slide-element:nth-child(1){transition-delay:0s;}
+.admin-auth-credentials-panel.signup .slide-element:nth-child(2){transition-delay:.1s;}
+.admin-auth-credentials-panel.signup .slide-element:nth-child(3){transition-delay:.2s;}
+.admin-auth-credentials-panel.signup .slide-element:nth-child(4){transition-delay:.3s;}
+.admin-auth-credentials-panel.signup .slide-element:nth-child(5){transition-delay:.4s;}
+.admin-auth-credentials-panel.signup .slide-element:nth-child(6){transition-delay:.5s;}
+
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signup .slide-element{
+transform:translateX(0%);
+opacity:1;
+filter:blur(0px);
+}
+
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signup .slide-element:nth-child(1){transition-delay:1.7s;}
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signup .slide-element:nth-child(2){transition-delay:1.8s;}
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signup .slide-element:nth-child(3){transition-delay:1.9s;}
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signup .slide-element:nth-child(4){transition-delay:1.9s;}
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signup .slide-element:nth-child(5){transition-delay:2s;}
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signup .slide-element:nth-child(6){transition-delay:2.1s;}
+
+.admin-auth-credentials-panel h2{
+font-size:32px;
+text-align:center;
+}
+
+.admin-auth-field-wrapper{
+position:relative;
+width:100%;
+height:50px;
+margin-top:25px;
+}
+
+.admin-auth-field-wrapper input{
+width:100%;
+height:100%;
+background:transparent;
+border:none;
+outline:none;
+font-size:16px;
+font-weight:600;
+border-bottom:2px solid #fff;
+padding-right:23px;
+transition:.5s;
+}
+
+.admin-auth-field-wrapper input:focus,
+.admin-auth-field-wrapper input:valid{
+border-bottom:2px solid #00d4ff;
+}
+
+.admin-auth-field-wrapper label{
+position:absolute;
+top:50%;
+left:0;
+transform:translateY(-50%);
+font-size:16px;
+transition:.5s;
+}
+
+.admin-auth-field-wrapper input:focus~label,
+.admin-auth-field-wrapper input:valid~label{
+top:-5px;
+color:#00d4ff;
+}
+
+.admin-auth-field-wrapper i{
+position:absolute;
+top:50%;
+right:0;
+font-size:18px;
+transform:translateY(-50%);
+}
+
+.admin-auth-submit-button{
+position:relative;
+width:100%;
+height:45px;
+background:transparent;
+border-radius:40px;
+cursor:pointer;
+font-size:16px;
+font-weight:600;
+border:2px solid #00d4ff;
+overflow:hidden;
+z-index:1;
+}
+
+.admin-auth-submit-button::before{
+content:"";
+position:absolute;
+height:300%;
+width:100%;
+background:linear-gradient(#1a1a2e,#00d4ff,#1a1a2e,#00d4ff);
+top:-100%;
+left:0;
+z-index:-1;
+transition:.5s;
+}
+
+.admin-auth-submit-button:hover:before{
+top:0;
+}
+
+.admin-auth-switch-link{
+font-size:14px;
+text-align:center;
+margin:20px 0 10px;
+}
+
+.admin-auth-switch-link a{
+text-decoration:none;
+color:#00d4ff;
+font-weight:600;
+}
+
+.admin-auth-switch-link a:hover{
+text-decoration:underline;
+}
+
+.admin-auth-welcome-section{
+position:absolute;
+top:0;
+height:100%;
+width:50%;
+display:flex;
+justify-content:center;
+flex-direction:column;
+}
+
+.admin-auth-welcome-section.signin{
+right:0;
+text-align:right;
+padding:0 40px 60px 150px;
+}
+
+.admin-auth-welcome-section.signin .slide-element{
+transform:translateX(0);
+transition:.7s ease;
+transition-delay:2.1s;
+opacity:1;
+filter:blur(0px);
+}
+.admin-auth-wrapper.toggled 
+.admin-auth-welcome-section.signin 
+.slide-element{
+transform:translateX(120%);
+opacity:0;
+filter:blur(10px);
+transition:.7s ease;
+transition-delay:0s;
+}
+.admin-auth-welcome-section.signup{
+left:0;
+text-align:left;
+padding:0 150px 60px 38px;
+pointer-events:none;
+}
+
+.admin-auth-welcome-section.signup .slide-element{
+transform:translateX(-120%);
+transition:.7s ease;
+opacity:0;
+filter:blur(10px);
+}
+
+.admin-auth-wrapper.toggled 
+.admin-auth-welcome-section.signup 
+.slide-element{
+transform:translateX(0);
+opacity:1;
+filter:blur(0px);
+transition:.7s ease;
+transition-delay:2.0s;
+}
+
+.admin-auth-welcome-section h2{
+text-transform:uppercase;
+font-size:36px;
+line-height:1.3;
+}
+
+.admin-auth-wrapper .admin-auth-background-shape{
+position:absolute;
+right:0;
+top:-5px;
+height:600px;
+width:850px;
+background:linear-gradient(45deg,#1a1a2e,#00d4ff);
+transform:rotate(10deg) skewY(40deg);
+transform-origin:bottom right;
+transition:1.5s ease;
+transition-delay:1.6s;
+}
+
+.admin-auth-wrapper.toggled .admin-auth-background-shape{
+transform:rotate(0deg) skewY(0deg);
+transition-delay:.5s;
+}
+
+.admin-auth-wrapper .admin-auth-secondary-shape{
+position:absolute;
+left:250px;
+top:100%;
+height:700px;
+width:850px;
+background:#1a1a2e;
+border-top:3px solid #00d4ff;
+transform:rotate(0deg) skewY(0deg);
+transform-origin:bottom left;
+transition:1.5s ease;
+transition-delay:.5s;
+}
+
+.admin-auth-wrapper.toggled .admin-auth-secondary-shape{
+transform:rotate(-11deg) skewY(-41deg);
+transition-delay:1.2s;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+body{padding:10px;}
+
+.admin-auth-footer{
+margin-top:20px;
+font-size:13px;
+}
+
+.admin-auth-wrapper{
+height:auto;
+min-height:500px;
+flex-direction:column;
+}
+
+.admin-auth-wrapper .admin-auth-credentials-panel,
+.admin-auth-welcome-section{
+width:100%;
+position:relative;
+}
+
+.admin-auth-credentials-panel.signin,
+.admin-auth-credentials-panel.signup{
+padding:40px 30px;
+left:0;
+right:0;
+}
+
+.admin-auth-credentials-panel.signin{
+display:flex;
+animation:fadeInUp .6s ease forwards;
+}
+
+.admin-auth-credentials-panel.signup{
+display:none;
+}
+
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signin{
+display:none;
+animation:fadeOutDown .6s ease forwards;
+}
+
+.admin-auth-wrapper.toggled .admin-auth-credentials-panel.signup{
+display:flex;
+animation:fadeInUp .6s ease forwards;
+}
+
+@keyframes fadeInUp{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes fadeOutDown{
+from{opacity:1;transform:translateY(0);}
+to{opacity:0;transform:translateY(30px);}
+}
+
+.admin-auth-welcome-section{display:none;}
+
+.admin-auth-wrapper .admin-auth-background-shape,
+.admin-auth-wrapper .admin-auth-secondary-shape{
+display:none;
+}
+
+}
+
+@media(max-width:480px){
+
+.admin-auth-credentials-panel.signin,
+.admin-auth-credentials-panel.signup{
+padding:30px 20px;
+}
+
+.admin-auth-credentials-panel h2{font-size:24px;}
+
+.admin-auth-submit-button{
+font-size:14px;
+height:40px;
+}
+
+.admin-auth-switch-link{font-size:13px;}
+
+}
